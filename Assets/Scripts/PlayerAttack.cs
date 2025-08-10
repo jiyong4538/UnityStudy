@@ -20,10 +20,11 @@ public class PlayerAttack : MonoBehaviour
     }
 
     float cooldown=0;
-        float term = 1f;
+    float term = 1f;
 
     void HandleAttackInput()
     {
+        Debug.Log("예시 테스트");
         cooldown += Time.deltaTime;
         if(cooldown>term)
         {
